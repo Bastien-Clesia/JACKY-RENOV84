@@ -1,0 +1,68 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#fafafa;color:#222;}
+
+.nav{
+display:flex;
+justify-content:space-between;
+padding:15px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav a{margin:0 10px;text-decoration:none;color:#000;}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.btn{
+display:inline-block;
+margin-top:15px;
+background:#0f766e;
+color:white;
+padding:12px 25px;
+border-radius:25px;
+text-decoration:none;
+}
+
+.container{padding:60px 20px;max-width:1200px;margin:auto;}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+}
+
+.seo{padding:40px 20px;max-width:900px;margin:auto;}
+
+.slider-container{
+position:relative;
+max-width:800px;
+margin:auto;
+overflow:hidden;
+border-radius:15px;
+}
+
+.slider-container img{width:100%;display:block;}
+
+.after{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+overflow:hidden;
+clip-path: inset(0 50% 0 0);
+}
+
+footer{text-align:center;padding:30px;background:#111;color:white;}
